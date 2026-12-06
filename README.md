@@ -94,4 +94,4 @@ Dê um duplo clique no arquivo **`iniciar_projeto.bat`** na raiz do projeto. Ele
 
 ---
 
-Desenvolvido porao — *Desafio da DIO*.
+Desenvolvido paraa o — *Desafio da DIO*.
